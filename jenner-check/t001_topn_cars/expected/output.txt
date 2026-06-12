@@ -1,0 +1,17 @@
+                                              Top Models by Invoice price                                               
+
+                                              Top Models by Invoice price                                               
+
+Rank      Model           INVOICE 
+1         X5 4.4i         $48,690.00
+2         MDX             $33,337.00
+3         TL 4dr          $30,299.00
+4         325Ci 2dr       $28,245.00
+5         TSX 4dr         $24,647.00
+6         RSX Type S 2dr  $21,761.00
+7         Accord LX 4dr   $18,361.00
+8         Camry LE 4dr    $17,558.00
+9         Cavalier 4dr    $13,697.00
+10        Corolla CE 4dr  $12,787.00
+
+SUM of INVOICE for ALL values of MODEL: 274089 (12 total rows)

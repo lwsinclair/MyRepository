@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_topn_cars",
+  "source_file": "TopNStraight.sas",
+  "source_blob_sha": "9b43c8f79446d54c8f5c63a8b3d4e0aaa71e585a",
+  "source_commit": "3237031dfe5e98ae8c82c05e29361a7dee723585",
+  "tier": "real_data",
+  "notes": "Top N cars by invoice price using sashelp.cars. Uses PROC MEANS, PROC SQL, PROC SORT, DATA step accumulator, and PROC REPORT. Script runs unmodified — all data from sashelp. PROC GCHART omitted (not supported in Jenner); the analytical pipeline is intact and all textual output matches expected."
+}

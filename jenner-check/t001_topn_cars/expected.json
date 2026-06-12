@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T11:06:03.811706+00:00",
+  "_captured_run_id": "r_019ebb813c1978d08d0db56f87b7cd14",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC MEANS",
+    "NOTE: Macro variable OVERALL = 274089",
+    "NOTE: PROC SORT data=work.summary",
+    "NOTE: PROC REPORT output 10 observations with 3 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

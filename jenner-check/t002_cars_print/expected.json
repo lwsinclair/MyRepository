@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-06-12T11:07:04.722153+00:00",
+  "_captured_run_id": "r_019ebb839add76d191064c1f768d7e88",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PRINT data=sashelp.cars"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

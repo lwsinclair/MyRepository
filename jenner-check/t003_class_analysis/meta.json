@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_class_analysis",
+  "source_file": "class_analysis.sas",
+  "source_blob_sha": "f9cfdd3ca2093664ddf1aabbd26ea1ce64456a4b",
+  "source_commit": "3237031dfe5e98ae8c82c05e29361a7dee723585",
+  "tier": "real_data",
+  "notes": "PROC PRINT with explicit VAR statement selecting prediction interval columns. Source references sashelp.classfit (regression fit dataset, not in Jenner sashelp); mock data created with matching column structure (Name, Age, Predict, LowerMean, Upper, UpperMean). PROC PRINT + VAR logic exercises the column selection exactly as written."
+}

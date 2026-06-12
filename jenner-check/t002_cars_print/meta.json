@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_cars_print",
+  "source_file": "cars.sas",
+  "source_blob_sha": "201c9d17124fa8994e2656b5e8dda49c8bd84ea5",
+  "source_commit": "3237031dfe5e98ae8c82c05e29361a7dee723585",
+  "tier": "real_data",
+  "notes": "PROC PRINT of cars data. Source script references sashelp.classfit (not available); substituted sashelp.cars which matches the filename intent and has the same PROC PRINT structure."
+}
